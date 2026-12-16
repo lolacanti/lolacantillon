@@ -134,19 +134,6 @@ img{display:block;width:100%}
 .about .etc a:hover{color:var(--bg)}
 .about .kicker{letter-spacing:.35em;margin-top:24px;font-size:14px;color:var(--ink)}
 
-/* books + quotes */
-.reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;margin:72px 0 0;padding-top:34px;border-top:1px solid var(--hairline)}
-.reading[hidden]{display:none}
-.reading .lab{font-size:12px;color:var(--grey);margin-bottom:14px}
-.books{list-style:none}
-.books li{padding:12px 0;border-bottom:1px solid var(--hairline)}
-.books li:first-child{padding-top:0}
-.books .by{color:var(--grey);font-size:13.5px}
-.books .why{font-size:13.5px;color:#3a3833;margin-top:2px}
-.quotes blockquote{margin-bottom:30px;max-width:40ch}
-.quotes blockquote p{font-size:18px;line-height:1.5;color:var(--ink)}
-.quotes cite{display:block;font-style:normal;font-size:12px;color:var(--grey);margin-top:6px}
-
 /* signature + contact */
 .outro{margin-top:64px}
 .sig{font-family:'Mrs Saint Delafield',cursive;font-size:54px;line-height:1;transform:rotate(-3deg);display:inline-block}
@@ -161,7 +148,6 @@ img{display:block;width:100%}
   .top{margin-bottom:34px}
   .statement{margin-bottom:6px}
   .about{margin-top:48px}
-  .reading{grid-template-columns:1fr;gap:44px;margin-top:48px}
   .outro{margin-top:48px}
 }
 </style>
@@ -175,6 +161,7 @@ img{display:block;width:100%}
     <span class="name">Lola Cantillon</span>
     <nav>
       <a href="#about">about</a>
+      <a href="media.html">media</a>
       <a href="mailto:lola-maeve.cantillon@rice.edu">contact</a>
     </nav>
   </div>
@@ -246,21 +233,6 @@ img{display:block;width:100%}
     </div>
     <p class="kicker">lola&nbsp; maeve&nbsp; eithne&nbsp; cantillon</p>
   </div>
-
-  <!-- books + quotes: fill in the lists, then delete the word "hidden" below to show the section.
-       book:   <li>title <span class="by">by author</span><p class="why">one line on why (optional)</p></li>
-       quote:  <blockquote><p>“the quote”</p><cite>who said it, where</cite></blockquote>
-       also add <a href="#reading">reading</a> to the nav at the top. -->
-  <section class="reading" id="reading" hidden>
-    <div>
-      <div class="lab">books i've been reading —</div>
-      <ul class="books">
-      </ul>
-    </div>
-    <div class="quotes">
-      <div class="lab">quotes i love —</div>
-    </div>
-  </section>
 
   <div class="outro">
     <span class="sig">LMEC</span>

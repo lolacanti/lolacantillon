@@ -110,3 +110,32 @@ h1{font-size:clamp(36px,7vw,76px);line-height:.92;letter-spacing:-.055em;font-we
   .phones{grid-template-columns:1fr;justify-items:center}
   .phones figure{max-width:300px}
 }
+
+/* media page: three lists, then quotes */
+.top nav a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;border-top:1px solid var(--hairline);padding-top:34px}
+.media h2,.quotes h2{font-size:22px;font-weight:400;letter-spacing:-.02em;line-height:1.2;margin-bottom:14px}
+.media ul{list-style:none}
+.media li{padding:11px 0;border-bottom:1px solid var(--hairline)}
+.media .by{color:var(--grey);font-size:13.5px}
+.media li p{font-size:13.5px;color:#3a3833;margin-top:2px}
+/* little covers: tall for books and movies, square for songs, each a bit crooked */
+.media li:not(.soon){display:flex;align-items:center;gap:16px;min-height:96px}
+.media li>div{min-width:0}
+.media .by{display:block}
+.media .cover{flex:none;width:48px;height:72px;object-fit:cover;border-radius:3px;box-shadow:0 1px 2px rgba(29,28,26,.18),0 4px 10px rgba(29,28,26,.12);transform:rotate(-3deg);transition:transform .2s ease}
+.media .cover.square{width:56px;height:56px}
+.media li:nth-child(even) .cover{transform:rotate(2.5deg)}
+.media li:hover .cover{transform:rotate(0) scale(1.08)}
+@media (prefers-reduced-motion:reduce){.media .cover{transition:none}}
+.quotes{margin-top:56px;border-top:1px solid var(--hairline);padding-top:34px}
+.quote-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 44px}
+.quotes blockquote p{font-size:18px;line-height:1.5;max-width:40ch}
+.quotes .long{grid-column:1 / -1}
+.quotes .long p{font-size:16px;line-height:1.65;max-width:68ch;color:#3a3833}
+.quotes cite{display:block;font-style:normal;font-size:12px;color:var(--grey);margin-top:6px}
+.media .soon,.quotes .soon{color:var(--grey);font-size:13.5px}
+@media(max-width:760px){
+  .media,.quote-list{grid-template-columns:1fr}
+  .top nav{gap:14px}
+}
