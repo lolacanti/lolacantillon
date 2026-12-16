@@ -101,3 +101,12 @@ h1{font-size:clamp(36px,7vw,76px);line-height:.92;letter-spacing:-.055em;font-we
 /* full-width screenshots at their natural size (used for app projects) */
 .shots{margin-top:48px;display:grid;gap:16px}
 .shots img{border:1px solid var(--hairline);border-radius:2px}
+
+/* a row of phone screens with captions */
+.phones{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.phones img{border:1px solid var(--hairline);border-radius:24px}
+.phones figcaption{font-size:12px;color:var(--grey);margin-top:10px}
+@media(max-width:760px){
+  .phones{grid-template-columns:1fr;justify-items:center}
+  .phones figure{max-width:300px}
+}
