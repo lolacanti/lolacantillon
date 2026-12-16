@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>media — lola cantillon</title>
-<meta name="description" content="books, songs, movies and quotes lola cantillon has been loving lately.">
+<meta name="description" content="books, songs, movies, paintings and quotes lola cantillon has been loving lately.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 L18.5 12.5 L28 11 L20 17 L25 26 L16 20.5 L7 26 L12 17 L4 11 L13.5 12.5 Z' fill='%231d1c1a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,54 +21,69 @@
       <a href="index.html#work">work</a>
       <a href="index.html#about">about</a>
       <a href="media.html" aria-current="page">media</a>
+      <a href="writing.html">writing</a>
       <a href="mailto:lola-maeve.cantillon@rice.edu">contact</a>
     </nav>
   </div>
 
   <section class="project-hero">
     <h1>media</h1>
-    <p class="dek">books, songs, movies and quotes i've been loving lately.</p>
+    <p class="dek" style="max-width:none">books, songs, movies, paintings and quotes i've been loving lately.</p>
+    <span class="note" aria-hidden="true">hover or tap to see why</span>
   </section>
 
-  <!-- to add something: save its cover in images/media/, copy the example line in a section and paste it inside the list. -->
+  <!-- to add something: save its cover in images/media/, copy the example line in a section and paste it inside the list.
+       the text in <p class="why"> is the little note that shows up on hover or tap. -->
   <div class="media">
     <section aria-labelledby="books">
       <h2 id="books">books</h2>
-      <!-- <li><img class="cover" src="images/media/book-name.jpg" alt=""><div>title <span class="by">author</span><p>one line on why (optional)</p></div></li> -->
+      <!-- <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/book-name.jpg" alt=""><span>title <span class="by">author</span></span></button><p class="why">why i love it</p></li> -->
       <ul>
-        <li><img class="cover" src="images/media/the-life-you-can-save.jpg" alt=""><div>the life you can save <span class="by">peter singer</span></div></li>
-        <li><img class="cover" src="images/media/kitchen-confidential.jpg" alt=""><div>kitchen confidential <span class="by">anthony bourdain</span></div></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/the-life-you-can-save.jpg" alt=""><span>the life you can save <span class="by">peter singer</span></span></button><p class="why">i actually read this book years ago now, but it's shaped the way i view the world ever since. global poverty seems like a vast, untouchable topic. TLYCS dumbs it down for us, negating the excuse of not being able to do your part in helping the world, simply because you don't know how to, or where to begin.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/kitchen-confidential.jpg" alt=""><span>kitchen confidential <span class="by">anthony bourdain</span></span></button><p class="why">anthony bourdain is a particular figure i've grown to love. i can only hope to scratch the surface in the way he perceives the world and treats those around him. food is my culture, but also what i believe to be one of the best ways to get to know someone, over shared food.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/the-odyssey.svg" alt=""><span>the odyssey <span class="by">homer</span></span></button><p class="why">surprisingly enough, this was my childhood bedtime story. my dad and i shared this book like a sacred memory from when i was young, and i believe it may be what sparked my love of the ocean, and literature. i'm determined to make it my children's bedtime book as well.</p></li>
       </ul>
     </section>
     <section aria-labelledby="songs">
       <h2 id="songs">songs</h2>
-      <!-- <li><img class="cover square" src="images/media/song-name.jpg" alt=""><div>song <span class="by">artist</span></div></li> -->
+      <!-- <li class="has-why"><button type="button" aria-expanded="false"><img class="cover square" src="images/media/song-name.jpg" alt=""><span>title <span class="by">artist</span></span></button><p class="why">why i love it</p></li> -->
       <ul>
-        <li><img class="cover square" src="images/media/oh-que-sera.jpg" alt=""><div>oh qué será <span class="by">willie colón</span></div></li>
-        <li><img class="cover square" src="images/media/reste-avec-moi.jpg" alt=""><div>reste avec moi <span class="by">pépite</span></div></li>
-        <li><img class="cover square" src="images/media/dont-look-back-in-anger.jpg" alt=""><div>don't look back in anger <span class="by">oasis</span></div></li>
-        <li><img class="cover square" src="images/media/mishima.jpg" alt=""><div>string quartet no. 3 “mishima”: vi. mishima/closing <span class="by">philip glass, played by kronos quartet</span></div></li>
-        <li><img class="cover square" src="images/media/myth.jpg" alt=""><div>myth <span class="by">beach house</span></div></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover square" src="images/media/oh-que-sera.jpg" alt=""><span>oh qué será <span class="by">willie colón</span></span></button><p class="why">apart from it being my favorite feel good song, and my default for a morning walk or when i paint, the message behind oh qué será is what makes it so special: “what will be, will be.” at its core, it centers on a quiet current running through all things, one we have to make peace with to find real satisfaction.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover square" src="images/media/reste-avec-moi.jpg" alt=""><span>reste avec moi <span class="by">pépite</span></span></button><p class="why">reste avec moi, which translates to “stay with me”, has a couple different meanings for me. one, obviously, wanting to have someone by my side. but i think it's evolved to reminding myself that i'll always have myself by my side, and that should be most important, and to not lose sight of that.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover square" src="images/media/dont-look-back-in-anger.jpg" alt=""><span>don't look back in anger <span class="by">oasis</span></span></button><p class="why">a classic, ringing with nostalgia, with baked in lessons to remember. it reminds me to always cherish the memories that i have, both good and bad, because i wouldn't be who i was without them.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover square" src="images/media/mishima.jpg" alt=""><span>string quartet no. 3 “mishima”: vi. mishima/closing <span class="by">philip glass, played by kronos quartet</span></span></button><p class="why">my sister, molly, showed me this one. it's by philip glass, who also scored the film “koyaanisqatsi”, a non-narrative pioneer film which essentially depicts the history of humanity. glass himself was a pioneer in composing, and makes music that makes me feel like i can conquer anything.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover square" src="images/media/myth.jpg" alt=""><span>myth <span class="by">beach house</span></span></button><p class="why">i'm a long time beach house fan. i think it tells a compelling tale of the fictions we invent about who we are, who we love, and what we've been through, and the struggle between clinging to a reassuring story and leaving it behind to move on.</p></li>
       </ul>
     </section>
     <section aria-labelledby="movies">
       <h2 id="movies">movies</h2>
-      <!-- <li><img class="cover" src="images/media/movie-name.jpg" alt=""><div>title <span class="by">director, year</span><p>one line on why (optional)</p></div></li> -->
+      <!-- <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/movie-name.jpg" alt=""><span>title <span class="by">director, year</span></span></button><p class="why">why i love it</p></li> -->
       <ul>
-        <li><img class="cover" src="images/media/dune-part-one.jpg" alt=""><div>dune: part one <span class="by">denis villeneuve, 2021</span></div></li>
-        <li><img class="cover" src="images/media/you-can-see-everything.jpg" alt=""><div>you can see everything <span class="by">nathan fielder &amp; lance oppenheim, 2026</span></div></li>
-        <li><img class="cover" src="images/media/spirited-away.jpg" alt=""><div>spirited away <span class="by">hayao miyazaki, 2001</span></div></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/dune-part-one.jpg" alt=""><span>dune: part one <span class="by">denis villeneuve, 2021</span></span></button><p class="why">my first time watching anything from the dune series, and on cinematics alone, it's a masterpiece. the plot, the build up and storytelling, in combination with the beautiful landscapes is so pleasing to me.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/you-can-see-everything.jpg" alt=""><span>you can see everything <span class="by">nathan fielder &amp; lance oppenheim, 2026</span></span></button><p class="why">i'm a huge fan of films that make me think, and cause conversations for hours over it. after watching it, i don't think i stopped talking about it for weeks.</p></li>
+        <li class="has-why"><button type="button" aria-expanded="false"><img class="cover" src="images/media/spirited-away.jpg" alt=""><span>spirited away <span class="by">hayao miyazaki, 2001</span></span></button><p class="why">this film i hold particularly close to my heart. it's a childhood favorite that weirdly scarred me, but shaped me into the person i am today. it taught me how much identity and knowing who you are matters.</p></li>
       </ul>
     </section>
   </div>
 
+  <section class="paintings" aria-labelledby="paintings">
+    <h2 id="paintings">paintings</h2>
+    <!-- to add one: copy a painting below and swap the image, its width and height (in both spots), title, painter and note. -->
+    <div class="wall">
+      <div class="has-why" style="--shape:1008/609"><button type="button" aria-expanded="false"><img src="images/media/the-gulf-stream.jpg" width="1008" height="609" alt="a man lies on a small broken boat in rough water, circled by sharks"><span>the gulf stream <span class="by">winslow homer, 1899</span></span></button><p class="why">a broken boat, sharks circling, a storm on the way, and he's just looking off to the side, completely calm. there's a ship on the horizon, and you never find out if it saw him. it's the ocean i love, with none of the danger left out.</p></div>
+      <div class="has-why" style="--shape:736/941"><button type="button" aria-expanded="false"><img src="images/media/the-swing.jpg" width="736" height="941" alt="a woman in a pink dress on a swing, kicking off her shoe in a lush garden"><span>the swing <span class="by">jean-honoré fragonard, c. 1767</span></span></button><p class="why">she's mid-air, her shoe is flying off into the trees, and everyone in the garden is up to something. all that dark green, and the light lands right on the pink dress. it's proof that something can be completely silly and still beautifully composed.</p></div>
+      <div class="has-why" style="--shape:300/323"><button type="button" aria-expanded="false"><img src="images/media/young-lady-with-the-shiner.jpg" width="300" height="323" alt="a girl with a black eye and braids grins on a bench outside the principal's office"><span>the young lady with the shiner <span class="by">norman rockwell, 1953</span></span></button><p class="why">a black eye, messy braids, a seat outside the principal's office, and she has never been prouder. the grown-ups are whispering in the doorway and she's grinning like she won. i'd like to go through life with that energy.</p></div>
+    </div>
+  </section>
+
   <section class="quotes" aria-labelledby="quotes">
     <h2 id="quotes">quotes</h2>
-    <!-- <blockquote><p>“the quote”</p><cite>who said it, where</cite></blockquote> -->
+    <!-- <div class="has-why"><blockquote><p>“the quote”</p><cite>who said it, where</cite></blockquote><button type="button" class="ask" aria-expanded="false">why?</button><p class="why">why i love it</p></div> -->
     <div class="quote-list">
-      <blockquote lang="fr"><p>“l'essentiel est invisible pour les yeux.”</p><cite>antoine de saint-exupéry, le petit prince</cite></blockquote>
-      <blockquote><p>“I never wish to be easily defined.”</p><cite>attributed to franz kafka</cite></blockquote>
-      <blockquote class="long"><p>“We are always living in expectation of better things, at the same time we often repent and long to have the past back again. We look upon the present as something to be put up with while it lasts, and serving only as the way towards our goal. Hence most people, if they glance back when they come to the end of life, will find that all along they have been living <i>ad interim</i>: they will be surprised to find that the very thing they disregarded and let slip by unenjoyed, was just the life in the expectation of which they passed all their time. Of how many a man may it not be said that hope made a fool of him until he danced into the arms of death!”</p><cite>arthur schopenhauer</cite></blockquote>
+      <div class="has-why"><blockquote lang="fr"><p>“l'essentiel est invisible pour les yeux.”</p><cite>antoine de saint-exupéry, le petit prince</cite></blockquote><button type="button" class="ask" aria-expanded="false">why?</button><p class="why">“what is essential is invisible to the eye.” a funny thing for a design person to love, but i think it's the whole point. the best part of anything well made is how it makes you feel.</p></div>
+      <div class="has-why"><blockquote><p>“I never wish to be easily defined.”</p><cite>attributed to franz kafka</cite></blockquote><button type="button" class="ask" aria-expanded="false">why?</button><p class="why">i study computer science and economics, i found my way into design sideways, and i have strong opinions about cheese. i'd like to keep it confusing.</p></div>
+      <div class="has-why"><blockquote><p>“A man who has been through bitter experiences and travelled far enjoys even his sufferings after a time.”</p><cite>homer, the odyssey</cite></blockquote><button type="button" class="ask" aria-expanded="false">why?</button><p class="why">straight out of my childhood bedtime story. i love the idea that even the hard parts turn into something worth telling, once you've come far enough.</p></div>
+      <div class="has-why long"><blockquote><p>“We are always living in expectation of better things, at the same time we often repent and long to have the past back again. We look upon the present as something to be put up with while it lasts, and serving only as the way towards our goal. Hence most people, if they glance back when they come to the end of life, will find that all along they have been living <i>ad interim</i>: they will be surprised to find that the very thing they disregarded and let slip by unenjoyed, was just the life in the expectation of which they passed all their time. Of how many a man may it not be said that hope made a fool of him until he danced into the arms of death!”</p><cite>arthur schopenhauer</cite></blockquote><button type="button" class="ask" aria-expanded="false">why?</button><p class="why">a famously grumpy man spending a whole paragraph telling you to enjoy your life. i'm a senior and very good at looking forward to the next thing, so i need the reminder that this is the thing.</p></div>
     </div>
   </section>
 
@@ -81,5 +96,24 @@
     <div class="updated">made by hand, with love & lavender matcha</div>
   </div>
 </div>
+<script>
+// hovering shows a note (that part is css). clicking or tapping keeps it open.
+(function(){
+  var items = document.querySelectorAll('.has-why');
+  function set(item, open){
+    item.classList.toggle('open', open);
+    item.querySelector('button').setAttribute('aria-expanded', open);
+  }
+  function closeAll(){ items.forEach(function(i){ set(i, false); }); }
+  document.addEventListener('click', function(e){
+    var item = e.target.closest('.has-why');
+    if(item && (e.target.closest('.why') || String(window.getSelection()))) return; // let people select text
+    var open = item && !item.classList.contains('open');
+    closeAll();
+    if(open) set(item, true);
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+})();
+</script>
 </body>
 </html>

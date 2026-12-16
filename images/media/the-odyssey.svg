@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240">
+<rect width="160" height="240" fill="#1f4e79"/>
+<circle cx="112" cy="84" r="21" fill="#f3c55b"/>
+<path d="M62 70 V138 M66 74 C92 92 96 116 92 132 H66 Z M58 84 C42 100 38 118 38 132 H58 Z" fill="#fffdf9" stroke="#fffdf9" stroke-width="3" stroke-linejoin="round"/>
+<path d="M26 142 H108 C104 160 92 166 78 166 H52 C38 166 30 158 26 142 Z" fill="#c8553d"/>
+<path d="M0 168 Q20 154 40 168 T80 168 T120 168 T160 168 V240 H0 Z" fill="#173b5c"/>
+<path d="M0 192 Q20 178 40 192 T80 192 T120 192 T160 192" fill="none" stroke="#8fb8d6" stroke-width="4"/>
+<path d="M0 214 Q20 200 40 214 T80 214 T120 214 T160 214" fill="none" stroke="#8fb8d6" stroke-width="4"/>
+<text x="80" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="2" fill="#fffdf9">ODYSSEY</text>
+</svg>
