@@ -134,6 +134,19 @@ img{display:block;width:100%}
 .about .etc a:hover{color:var(--bg)}
 .about .kicker{letter-spacing:.35em;margin-top:24px;font-size:14px;color:var(--ink)}
 
+/* books + quotes */
+.reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;margin:72px 0 0;padding-top:34px;border-top:1px solid var(--hairline)}
+.reading[hidden]{display:none}
+.reading .lab{font-size:12px;color:var(--grey);margin-bottom:14px}
+.books{list-style:none}
+.books li{padding:12px 0;border-bottom:1px solid var(--hairline)}
+.books li:first-child{padding-top:0}
+.books .by{color:var(--grey);font-size:13.5px}
+.books .why{font-size:13.5px;color:#3a3833;margin-top:2px}
+.quotes blockquote{margin-bottom:30px;max-width:40ch}
+.quotes blockquote p{font-size:18px;line-height:1.5;color:var(--ink)}
+.quotes cite{display:block;font-style:normal;font-size:12px;color:var(--grey);margin-top:6px}
+
 /* signature + contact */
 .outro{margin-top:64px}
 .sig{font-family:'Mrs Saint Delafield',cursive;font-size:54px;line-height:1;transform:rotate(-3deg);display:inline-block}
@@ -148,6 +161,7 @@ img{display:block;width:100%}
   .top{margin-bottom:34px}
   .statement{margin-bottom:6px}
   .about{margin-top:48px}
+  .reading{grid-template-columns:1fr;gap:44px;margin-top:48px}
   .outro{margin-top:48px}
 }
 </style>
@@ -175,9 +189,13 @@ img{display:block;width:100%}
   <!-- the board: each tile is a normal <a>. swap an img + caption, or copy a tile to add a project. -->
   <!-- data-w = tile width on desktop · data-fx = horizontal spot (0..1) · data-fy = vertical spot in px · data-r = resting tilt -->
   <div class="board" id="work">
+    <a class="tile" href="projects/beli.html" data-w="300" data-fx="0.84" data-fy="24" data-r="-1.2">
+      <figure><img src="images/beli-cover.jpg" alt="Did you eat here? Four phone screens from a product concept for Beli" loading="lazy">
+      <figcaption>did you eat here? a beli concept<span class="arr">↗</span><span class="note">(new!)</span></figcaption></figure>
+    </a>
     <a class="tile" href="projects/tastebuddy.html" data-w="290" data-fx="0.86" data-fy="318" data-r="2">
       <figure><img src="images/tastebuddy-home.jpg" alt="TasteBuddy homepage: a big green wordmark over a scrolling band of restaurant dishes" loading="lazy">
-      <figcaption>tastebuddy<span class="arr">↗</span><span class="note">(new!)</span></figcaption></figure>
+      <figcaption>tastebuddy<span class="arr">↗</span></figcaption></figure>
     </a>
     <a class="tile" href="projects/veloci.html" data-w="300" data-fx="0.44" data-fy="345" data-r="-1.5">
       <figure><img src="images/tile-veloci.jpg" alt="Veloci logo" loading="lazy">
@@ -191,7 +209,7 @@ img{display:block;width:100%}
       <figure><img src="images/tile-nomad.jpg" alt="nomad travel app — brand banner" loading="lazy">
       <figcaption>nomad<span class="arr">↗</span></figcaption></figure>
     </a>
-    <a class="tile" href="projects/beer-bike-26.html" data-w="280" data-fx="0.78" data-fy="28" data-r="-1.2">
+    <a class="tile" href="projects/beer-bike-26.html" data-w="280" data-fx="0.30" data-fy="590" data-r="1.2">
       <figure><img src="images/tile-beer-bike-26.jpg" alt="Beer Bike at Sid Richardson" loading="lazy">
       <figcaption>beer bike '26<span class="arr">↗</span></figcaption></figure>
     </a>
@@ -220,7 +238,7 @@ img{display:block;width:100%}
 
         <p>it started when i began running instagram for pub at rice, one of the oldest student-run bars in the country. somewhere between event posters, late-night captions, and trying to make beer specials look vaguely elegant, i realized that design is really just communication with better outfits. naturally, i then built pub’s entire website for fun.</p>
 
-        <p>since then, i’ve designed nomad in a weekend and watched it win a make-a-thon, read deal flow at rice’s student venture fund, and led marketing there. i also coordinate beer bike for my residential college, which is essentially event design at its most chaotic and culturally sacred. last summer, i sat in on founder meetings at a venture fund in new york and came away convinced that the best companies are not just built; they are designed. most recently, i built tastebuddy, a little ai app that turns restaurant dishes i love into recipes i can actually cook.</p>
+        <p>since then, i’ve designed nomad in a weekend and watched it win a make-a-thon, read deal flow at rice’s student venture fund, and led marketing there. i also coordinate beer bike for my residential college, which is essentially event design at its most chaotic and culturally sacred. last summer, i sat in on founder meetings at a venture fund in new york and came away convinced that the best companies are not just built; they are designed. this fall, i built tastebuddy, a little ai app that turns restaurant dishes i love into recipes i can actually cook, then designed a concept for beli, the app where i rank everything i eat.</p>
     </div>
     <div class="etc">
       <p>outside of that, i speak english, french, mandarin, and am currently on the hunt to add another language to my toolbox. i’m a self-declared fromagophile, with drunken goat currently holding the crown. i’m zealous about running, walking, and being outside in nearly any capacity, and i’m on a mission to eat on every continent before i turn 25. you can follow that particular quest on <a href="https://beliapp.co/app/lolacantillon" target="_blank" rel="noopener">beli at @lolacantillon</a>.</p>
@@ -228,6 +246,21 @@ img{display:block;width:100%}
     </div>
     <p class="kicker">lola&nbsp; maeve&nbsp; eithne&nbsp; cantillon</p>
   </div>
+
+  <!-- books + quotes: fill in the lists, then delete the word "hidden" below to show the section.
+       book:   <li>title <span class="by">by author</span><p class="why">one line on why (optional)</p></li>
+       quote:  <blockquote><p>“the quote”</p><cite>who said it, where</cite></blockquote>
+       also add <a href="#reading">reading</a> to the nav at the top. -->
+  <section class="reading" id="reading" hidden>
+    <div>
+      <div class="lab">books i've been reading —</div>
+      <ul class="books">
+      </ul>
+    </div>
+    <div class="quotes">
+      <div class="lab">quotes i love —</div>
+    </div>
+  </section>
 
   <div class="outro">
     <span class="sig">LMEC</span>
@@ -238,7 +271,7 @@ img{display:block;width:100%}
       &nbsp;·&nbsp; <a href="https://beliapp.co/app/lolacantillon" target="_blank" rel="noopener">beli</a>
       &nbsp;·&nbsp; houston, tx
     </div>
-    <div class="updated">last updated november 2026 · made by hand, with love &amp; lavender matcha</div>
+    <div class="updated">last updated december 2026 · made by hand, with love &amp; lavender matcha</div>
   </div>
 
 </div>
@@ -256,6 +289,12 @@ img{display:block;width:100%}
 
   function homePos(t){
     var w = t.offsetWidth || tileW(t);
+    if(board.offsetWidth < 600){
+      // phones: a loose single column, so no tile hides another
+      var i = tiles.indexOf(t), y = 8;
+      for(var k=0;k<i;k++) y += tiles[k].offsetHeight + 26;
+      return {x:(i%2 ? 1 : 0) * Math.max(0, board.offsetWidth - w), y:y, r:parseFloat(t.dataset.r)};
+    }
     var x = Math.max(0, parseFloat(t.dataset.fx) * Math.max(0, board.offsetWidth - w));
     return {x:x, y:parseFloat(t.dataset.fy), r:parseFloat(t.dataset.r)};
   }
@@ -263,7 +302,7 @@ img{display:block;width:100%}
   function homeHeight(){
     var max = 0;
     tiles.forEach(function(t){
-      var b = parseFloat(t.dataset.fy) + t.offsetHeight;
+      var b = homePos(t).y + t.offsetHeight;
       if(b > max) max = b;
     });
     return max + 24;
