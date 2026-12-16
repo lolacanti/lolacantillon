@@ -1,7 +1,7 @@
 lola cantillon — portfolio
 
 index.html            the homepage (the draggable wall of projects + about)
-media.html            books, songs, movies, paintings and quotes, each with a little note on why
+media.html            books, songs, movies, paintings and quotes. books, songs and movies each have a little note on why
 writing.html          essays, linking out to substack
 projects/*.html       one page per project, styled by projects/project-page.css
 images/               tile-*.jpg are homepage tiles; the rest are project photos
