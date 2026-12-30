@@ -24,7 +24,7 @@ a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;background:none
 img{display:block;width:100%}
 .page{max-width:1060px;margin:0 auto;padding:48px 24px 64px}
 .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:48px}
-.top .name{font-size:15px;letter-spacing:.02em;text-decoration:none}
+.top .name{font-size:15px;letter-spacing:.02em;text-decoration:none;color:var(--blue)}
 .top .name:hover{background:none;text-decoration:underline;text-underline-offset:3px}
 .top nav{display:flex;gap:18px;font-size:13.5px}
 .top nav a{text-decoration:none;color:var(--grey)}
